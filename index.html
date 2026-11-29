@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="IT ToolBox: strumenti professionali per System Administrator, Developer e IT Pro.">
+<meta name="theme-color" content="#0c1711">
 <title>IT ToolBox - Official Website</title>
 <style>
 :root {
@@ -115,9 +116,20 @@ section {padding:65px 24px}
   border-radius:13px;padding:22px;
 }
 .install li {margin:9px 0;color:var(--muted)}
+.license {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:26px;
+  max-width:850px;
+  margin:auto;
+}
+.license p {color:var(--muted);margin:8px 0}
+.license strong {color:var(--text)}
+.license a {color:var(--green);text-decoration:underline;text-underline-offset:3px}
 footer {
   text-align:center;padding:30px 20px;color:var(--muted);
-  font-size:13px;
+  font-size:13px;border-top:1px solid var(--border);
 }
 @media(max-width:800px) {
   .hero {grid-template-columns:1fr;padding-top:55px}
@@ -140,6 +152,7 @@ footer {
     <a href="#features">Funzionalità</a>
     <a href="#downloads">Download</a>
     <a href="#install">Installazione</a>
+    <a href="#license">Licenza</a>
   </div>
 </nav>
 </header>
@@ -232,7 +245,7 @@ footer {
       <h3>IT ToolBox per Windows</h3>
       <span class="version">VERSIONE 2.0.0</span>
       <p>Pacchetto ZIP per computer Windows.</p>
-      <a class="btn" href="https://github.com/Bilbo0094/IT-ToolBox-Releases/releases/download/v2.0.0/IT-ToolBox-Windows-v2.0.0.zip">
+      <a class="btn" href="https://github.com/Bilbo0094/IT-ToolBox-Releases/releases/latest/download/IT-ToolBox-Windows.zip">
         ↓ Download Windows
       </a>
     </div>
@@ -241,7 +254,7 @@ footer {
       <h3>IT ToolBox per Android</h3>
       <span class="version">VERSIONE 2.0.0</span>
       <p>File APK per dispositivi Android.</p>
-      <a class="btn" href="https://github.com/Bilbo0094/IT-ToolBox-Releases/releases/download/v2.0.0/IT-ToolBox-Android-v2.0.0.apk">
+      <a class="btn" href="https://github.com/Bilbo0094/IT-ToolBox-Releases/releases/latest/download/IT-ToolBox-app-release-Android.apk">
         ↓ Download Android
       </a>
     </div>
@@ -277,12 +290,25 @@ footer {
   </div>
 </div>
 </section>
+
+<section id="license">
+<div class="container">
+  <h2 class="section-title">Licenza e copyright</h2>
+  <p class="section-sub">IT ToolBox è un software proprietario.</p>
+  <div class="license">
+    <strong>Copyright © 2026 Rocco Rondinelli (Bilbo0094). Tutti i diritti riservati.</strong>
+    <p>IT ToolBox è gratuito per uso personale e per attività aziendali interne.</p>
+    <p>La copia, la modifica, la rivendita e la redistribuzione non autorizzate non sono consentite, fatti salvi i diritti e le eccezioni previsti dalla legge applicabile.</p>
+    <p>Consulta il testo completo della <a href="https://github.com/Bilbo0094/IT-ToolBox-Releases/blob/main/LICENSE.txt" target="_blank" rel="noopener noreferrer">licenza proprietaria</a>.</p>
+  </div>
+</div>
+</section>
 </main>
 
 <footer>
   <strong>IT ToolBox</strong> · Official Website<br>
   Version 2.0.0 · Windows & Android<br>
-  © 2026 IT ToolBox. All rights reserved.
+  Copyright © 2026 Rocco Rondinelli (Bilbo0094). All rights reserved.
 </footer>
 </body>
 </html>
