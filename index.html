@@ -99,7 +99,7 @@ section {padding:65px 24px}
 .feature p {color:var(--muted);font-size:14px;margin:0}
 .downloads {background:#111f17;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 .download-grid {
-  display:grid;grid-template-columns:1fr 1fr;gap:20px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
 }
 .download-card {
   background:var(--panel);border:1px solid var(--border);
@@ -134,6 +134,7 @@ footer {
 @media(max-width:800px) {
   .hero {grid-template-columns:1fr;padding-top:55px}
   .grid {grid-template-columns:repeat(2,1fr)}
+  .download-grid {grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:560px) {
   .navlinks {gap:12px;font-size:12px}
@@ -258,6 +259,19 @@ footer {
         ↓ Download Android
       </a>
     </div>
+
+    <!-- NUOVA SCHEDA: WEB APP -->
+    <div class="download-card">
+      <div class="symbol">🌐 Web App</div>
+      <h3>IT ToolBox Web</h3>
+      <span class="version">VERSIONE ONLINE</span>
+      <p>Utilizza IT ToolBox direttamente dal browser, senza scaricare o installare nulla.</p>
+      <a class="btn" href="https://bilbo0094.github.io/IT-ToolBox-Site/app/" target="_blank" rel="noopener noreferrer">
+        ↗ Apri IT ToolBox Web
+      </a>
+    </div>
+    <!-- FINE NUOVA SCHEDA -->
+
   </div>
 </div>
 </section>
